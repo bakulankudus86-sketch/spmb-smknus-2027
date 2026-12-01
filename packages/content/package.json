@@ -1,0 +1,10 @@
+{
+  "name": "@nusa-spmb/content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./contract": "./src/content-contract.json"
+  }
+}

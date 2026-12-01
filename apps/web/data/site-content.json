@@ -1,0 +1,185 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": "SPMB SMK Kristen Nusantara Kudus",
+  "contentStatus": "draft_pending_school_verification",
+  "school": {
+    "name": "SMK Kristen Nusantara Kudus",
+    "officialAddress": null,
+    "officialPhone": null,
+    "officialWhatsApp": null,
+    "officialEmail": null,
+    "officialWebsite": null,
+    "npsn": null,
+    "accreditation": null,
+    "logoAssetApproved": null,
+    "logoImageUrl": null
+  },
+  "admissions": {
+    "academicYear": null,
+    "registrationOpenDate": null,
+    "registrationCloseDate": null,
+    "selectionDate": null,
+    "announcementDate": null,
+    "registrationUrl": null,
+    "guideUrl": null,
+    "quotaByProgram": null,
+    "admissionTracks": null,
+    "documentRequirements": null,
+    "selectionMechanism": null,
+    "faq": [],
+    "contactChannel": null,
+    "status": "awaiting_official_announcement"
+  },
+  "programs": [
+    {
+      "id": "dpib",
+      "shortName": "DPIB",
+      "officialName": "Desain Pemodelan dan Informasi Bangunan",
+      "displayName": "Desain Pemodelan dan Informasi Bangunan (DPIB)",
+      "summary": "Bidang keahlian yang berkaitan dengan perencanaan, penggambaran, dan pemodelan informasi bangunan.",
+      "learningTopics": [
+        "Pemahaman gambar teknik",
+        "Dasar perencanaan bangunan",
+        "Pengenalan pemodelan informasi bangunan"
+      ],
+      "imageUrl": null,
+      "facilities": null,
+      "schoolSpecificCompetencies": null,
+      "careerExamples": null,
+      "verificationStatus": "official_name_locked_description_general_pending_school_review"
+    },
+    {
+      "id": "titl",
+      "shortName": "TITL",
+      "officialName": "Teknik Instalasi Tenaga Listrik",
+      "displayName": "Teknik Instalasi Tenaga Listrik (TITL)",
+      "summary": "Bidang keahlian yang mempelajari dasar instalasi dan pemanfaatan tenaga listrik.",
+      "learningTopics": [
+        "Pengenalan komponen kelistrikan",
+        "Dasar gambar instalasi",
+        "Prinsip keselamatan kerja kelistrikan"
+      ],
+      "imageUrl": null,
+      "facilities": null,
+      "schoolSpecificCompetencies": null,
+      "careerExamples": null,
+      "verificationStatus": "official_name_locked_description_general_pending_school_review"
+    },
+    {
+      "id": "tp",
+      "shortName": "TP",
+      "officialName": "Teknik Pemesinan",
+      "displayName": "Teknik Pemesinan (TP)",
+      "summary": "Bidang keahlian yang berkaitan dengan proses pemesinan dan dasar proses produksi.",
+      "learningTopics": [
+        "Pembacaan gambar teknik",
+        "Pengenalan proses pemesinan",
+        "Penerapan prosedur keselamatan kerja"
+      ],
+      "imageUrl": null,
+      "facilities": null,
+      "schoolSpecificCompetencies": null,
+      "careerExamples": null,
+      "verificationStatus": "official_name_locked_description_general_pending_school_review"
+    }
+  ],
+  "brand": {
+    "primary": "#00241A",
+    "primaryContainer": "#0D3B2E",
+    "gold": "#C5A059",
+    "surface": "#F9F9FF",
+    "white": "#FFFFFF",
+    "fontFamily": "Plus Jakarta Sans"
+  },
+  "homepage": {
+    "notice": "Informasi jadwal dan pendaftaran akan diumumkan oleh sekolah.",
+    "hero": {
+      "eyebrow": "SPMB SMK Kristen Nusantara Kudus",
+      "titleLead": "Keahlian untuk",
+      "titleAccent": "langkah masa depan.",
+      "description": "Kenali program keahlian dan pantau informasi penerimaan murid baru dari sumber resmi sekolah. Jadwal dan persyaratan akan ditampilkan setelah diumumkan.",
+      "primaryAction": "Jelajahi Program Keahlian",
+      "secondaryAction": "Informasi SPMB",
+      "footnote": "Pengumuman resmi akan dimuat di halaman ini setelah diverifikasi.",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCzw76NFMDd0r0JwI9-Kvk8I3Igjf18FQoGBYKq6bUg74VhU4CcnCFA1RkeVOFi2-BGt9TpJeW1en0rtiw7CbgoLzVwZgSMbU-jIyUUJLLEy4VL430Igdy1BTz_vK0pvy6WXRsG0txeL_gIifSMeD7cQcfhxI6TJQom04sZGBSJ9X_PyCMSL8O21DzKE8BGwhaNfjuUHD9nsEBrd74D2XroSlXlW4QPsEyiXzh13VV9Jm1A-1q9dUjV",
+      "imageCaption": "Ilustrasi pembelajaran vokasi, bukan dokumentasi fasilitas sekolah."
+    },
+    "quickInfo": [
+      {
+        "id": "schedule",
+        "label": "Jadwal pendaftaran",
+        "value": "Akan diumumkan"
+      },
+      {
+        "id": "requirements",
+        "label": "Persyaratan resmi",
+        "value": "Belum diterbitkan"
+      },
+      {
+        "id": "status",
+        "label": "Status penerimaan",
+        "value": "Menunggu pengumuman"
+      }
+    ],
+    "programSection": {
+      "eyebrow": "Kenali pilihanmu",
+      "title": "Tiga bidang keahlian, banyak kemungkinan.",
+      "description": "Informasi berikut adalah gambaran umum bidang keahlian. Rincian pembelajaran spesifik sekolah menunggu verifikasi resmi.",
+      "action": "Semua program keahlian"
+    },
+    "flowSection": {
+      "eyebrow": "Alur Penerimaan SPMB 2027/2028",
+      "title": "Alur Penerimaan Murid Baru. Transparan & Terarah.",
+      "description": "Pelajari 4 tahapan resmi penerimaan murid baru SMK Kristen Nusantara Kudus berpedoman pada Permendikdasmen No. 3 Tahun 2025. Klik setiap langkah untuk melihat contoh alur dan simulasi.",
+      "steps": [
+        {
+          "title": "Baca Pengumuman & Kuota",
+          "description": "Periksa jadwal gelombang, daya tampung 216 murid, dan 3 konsentrasi keahlian."
+        },
+        {
+          "title": "Siapkan Dokumen Persyaratan",
+          "description": "Ceklis mandiri berkas fisik & digital (SKL, KK, Akta, Rapor 5 semester, Bebas Buta Warna)."
+        },
+        {
+          "title": "Ajukan Pendaftaran (Online / Loket)",
+          "description": "Daftar mandiri secara online atau manfaatkan layanan pendampingan di kampus sekolah."
+        },
+        {
+          "title": "Pantau Verifikasi & Hasil Seleksi",
+          "description": "Validasi berkas, ikuti tes minat bakat industri, dan pantau pengumuman kelulusan resmi."
+        }
+      ]
+    },
+    "faqSection": {
+      "eyebrow": "Yang perlu diketahui",
+      "title": "Pertanyaan umum.",
+      "items": [
+        {
+          "question": "Kapan pendaftaran mulai dibuka?",
+          "answer": "Tanggal resmi belum diumumkan. Informasi akan diperbarui di halaman SPMB ini setelah disahkan sekolah."
+        },
+        {
+          "question": "Apa saja dokumen yang perlu disiapkan?",
+          "answer": "Persyaratan belum diterbitkan. Mohon gunakan daftar resmi ketika tersedia dan jangan mengirim dokumen melalui kanal yang belum diumumkan sekolah."
+        },
+        {
+          "question": "Bagaimana cara mengetahui status pendaftaran?",
+          "answer": "Fitur pendaftaran dan cek status belum aktif. Cara pemantauan akan dijelaskan bersama pengumuman resmi."
+        }
+      ]
+    },
+    "finalCta": {
+      "title": "Kenali bidang yang sesuai dengan minatmu.",
+      "description": "Pelajari gambaran umum program sebelum pengumuman pendaftaran.",
+      "action": "Lihat program"
+    }
+  },
+  "contentRules": [
+    "Nama program resmi hanya DPIB, TITL, dan TP sesuai displayName di atas.",
+    "Jangan menambahkan TKJ, RPL, atau TKRO.",
+    "Nilai null berarti belum tersedia atau belum diverifikasi; jangan tampilkan sebagai fakta.",
+    "Jadwal, kuota, jalur, syarat, alamat, kontak, NPSN, akreditasi, fasilitas, dan mitra harus disetujui sekolah sebelum dipublikasikan.",
+    "Karier ditulis sebagai contoh peluang, bukan jaminan pekerjaan.",
+    "Foto ilustrasi tidak boleh diberi keterangan seolah-olah dokumentasi fasilitas sekolah."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "nusa-spmb",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @nusa-spmb/web",
+    "build": "npm run build --workspace @nusa-spmb/web",
+    "lint": "npm run lint --workspace @nusa-spmb/web",
+    "typecheck": "npm run typecheck --workspace @nusa-spmb/web"
+  }
+}

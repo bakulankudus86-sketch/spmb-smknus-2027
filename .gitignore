@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.env*
+!.env.example
+.dev.vars*
+.open-next/
+.wrangler/
+.codeatlas/
+.kiro/
+*.zip
+*.docx
+*.pdf
+Analysis output *.png
+01_PROJECT_BLUEPRINT_*.md
+02_PRD_*.md
+03_SDLC_*.md
+04_ARCHITECTURE_*.md
+05_UX_*.md
+06_DESIGN_*.md
+07_STITCH_*.md
+npm-debug.log*
+.DS_Store
